@@ -26,6 +26,7 @@ Neoficiální Android aplikace s aktuálními odjezdy, polohou vozidel a QR kód
 | Podpora | ❌ končí v lednu 2027 | ✅ aktivní vývoj |
 
 DPMBinfo navíc nabízí vyhledání spojení, seznam vozidel, změny v dopravě, novinky, informace o tarifu, jízdenky, schémata linek, parkoviště P+R a výluky a události na mapě. 
+
 Aplikace Odjezdy se soustředí jen na to, co uživatel používá denně: odjezdy, polohu vozidel, mimořádnosti a šalinkartu.
 
 ## Funkce
