@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Záloha do cloudu a přenos na nový telefon (Android 12+): QR kód šalinkarty se nepřenáší -->
+<data-extraction-rules>
+    <cloud-backup>
+        <exclude domain="sharedpref" path="salinkarta.xml" />
+    </cloud-backup>
+    <device-transfer>
+        <exclude domain="sharedpref" path="salinkarta.xml" />
+    </device-transfer>
+</data-extraction-rules>

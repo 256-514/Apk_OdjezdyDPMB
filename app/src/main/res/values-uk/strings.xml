@@ -1,0 +1,162 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Тексти застосунку – українська. Відсутні тексти (назва застосунку, слоган) беруться з values/strings.xml. -->
+<resources>
+    <!-- загальне -->
+    <string name="cancel">СКАСУВАТИ</string>
+    <string name="cancel_short">Скасувати</string>
+    <string name="try_again">Спробувати ще раз</string>
+    <string name="minutes">%1$d хв</string>
+    <string name="minutes_approx">± %1$d хв</string>
+    <string name="minutes_text">%1$s хв</string>
+    <string name="percent">%1$d %%</string>
+    <string name="direction">» %1$s</string>
+    <string name="zone">Зона %1$s</string>
+
+    <!-- екрани -->
+    <string name="screen_departures">Відправлення</string>
+    <string name="menu_departures">Найближчі відправлення</string>
+    <string name="screen_map">Мапа</string>
+    <string name="menu_map">Розташування транспорту</string>
+    <string name="screen_incidents">Збої руху</string>
+    <string name="menu_incidents">Надзвичайні події</string>
+    <string name="screen_ticket">QR-код</string>
+    <string name="menu_ticket">Šalinkarta – QR-код</string>
+    <string name="screen_settings">Налаштування</string>
+    <string name="menu_settings">Налаштування</string>
+    <string name="trip_timetable">Розклад</string>
+
+    <!-- заголовок меню -->
+    <string name="drawer_subtitle">спалити вщент.</string>
+
+    <!-- описи значків -->
+    <string name="cd_favorite">Обрана</string>
+    <string name="cd_add_account">Додати обліковий запис</string>
+    <string name="cd_filter">Фільтр</string>
+    <string name="cd_clear">Очистити</string>
+    <string name="cd_remove_favorite">Прибрати з обраних</string>
+    <string name="cd_low_floor">Низькопідлоговий</string>
+    <string name="cd_my_location">Моє місцезнаходження</string>
+    <string name="cd_ticket_qr">QR-код Šalinkarta</string>
+
+    <!-- список зупинок -->
+    <string name="search_hint">Назва зупинки...</string>
+
+    <!-- деталі зупинки -->
+    <string name="live_connecting">Підключення до даних у реальному часі…</string>
+    <string name="live_unavailable">Дані в реальному часі недоступні – час за розкладом.</string>
+    <string name="no_departures">Найближчі 2 години звідси нічого не відправляється.</string>
+
+    <!-- розклад рейсу -->
+    <string name="vehicle_gone">Транспортного засобу вже немає в даних у реальному часі.</string>
+    <string name="trip_not_available">Розклад цього рейсу недоступний (додатковий рейс).</string>
+    <string name="trip_delay_note">Час перераховано з урахуванням поточного запізнення. Запізнення може змінитися під час поїздки!</string>
+
+    <!-- надзвичайні події -->
+    <string name="incidents_error">Не вдалося завантажити надзвичайні події: %1$s.</string>
+    <string name="incidents_none">Наразі немає повідомлень про надзвичайні події.</string>
+    <string name="incidents_ended_today">Завершені сьогодні</string>
+    <string name="incidents_source">Джерело: www.dpmb.cz · торкніться, щоб відкрити подробиці (чеською)</string>
+    <string name="incident_default_title">Надзвичайна подія</string>
+
+    <!-- мапа -->
+    <string name="map_type_auto">Автоматично</string>
+    <string name="map_type_light">Світла</string>
+    <string name="map_type_silver">Срібна</string>
+    <string name="map_type_night">Нічна</string>
+    <string name="map_type_dark">Темна</string>
+    <string name="on_time">вчасно</string>
+    <string name="map_no_live_data">Розташування транспорту недоступне – перевірте підключення до інтернету.</string>
+    <string name="location_off">Геолокацію в телефоні вимкнено</string>
+    <string name="location_no_permission">Застосунок не має доступу до геолокації</string>
+    <string name="location_searching">Визначаю місцезнаходження…</string>
+    <string name="location_not_found">Не вдалося визначити місцезнаходження</string>
+    <string name="location_outside">Ви поза зоною IDS JMK</string>
+    <string name="action_turn_on">Увімкнути</string>
+    <string name="action_allow">Дозволити</string>
+    <string name="action_settings">Налаштування</string>
+    <string name="filter_title">Показувати транспорт</string>
+    <string name="filter_trams">Трамваї</string>
+    <string name="filter_trolleybuses">Тролейбуси</string>
+    <string name="filter_buses_city">Автобуси – Брно</string>
+    <string name="filter_buses_regional">Автобуси – регіональні</string>
+    <string name="filter_trains">Поїзди</string>
+    <string name="filter_selected_lines">Вибрані лінії</string>
+    <string name="filter_lines_hint">напр. 4, 52, N89</string>
+    <string name="filter_low_floor">Лише низькопідлогові</string>
+    <string name="filter_apply">ФІЛЬТРУВАТИ</string>
+
+    <!-- вид транспорту в описі платформи -->
+    <string name="kind_tram">Трам</string>
+    <string name="kind_trolleybus">Трол</string>
+    <string name="kind_train">Поїзд</string>
+    <string name="kind_bus">Авт</string>
+
+    <!-- налаштування -->
+    <string name="settings_general">Загальні</string>
+    <string name="settings_language">Мова</string>
+    <string name="language_auto">Автоматично (мова телефону)</string>
+    <string name="settings_start_screen">Екран після запуску</string>
+    <string name="settings_map">Мапа</string>
+    <string name="settings_map_type">Тип мапи</string>
+    <string name="settings_timetable">Розклад</string>
+    <string name="settings_valid_until">Дійсний до: %1$s</string>
+    <string name="settings_downloaded">Завантажено %1$s</string>
+    <string name="settings_outdated">Сервер не публікував новий розклад з %1$s – відправлення відповідають останньому завантаженому.</string>
+    <string name="settings_update_now">Оновити зараз</string>
+    <string name="settings_updating">Оновлюю…</string>
+    <string name="settings_update_auto">Нова версія перевіряється автоматично під час відкриття застосунку</string>
+    <string name="settings_wifi_only">Оновлювати лише через Wi-Fi</string>
+    <string name="settings_wifi_only_desc">Близько 3 МБ. Коли розклад закінчується, він завантажиться і через мобільний інтернет.</string>
+    <string name="settings_debug">Режим налагодження</string>
+    <string name="settings_credits">Розклади та розташування транспорту: © KORDIS JMK, a.s., data.brno.cz (CC BY 4.0)\nМапа: © OpenFreeMap, © OpenMapTiles, дані © учасники OpenStreetMap</string>
+
+    <!-- завантаження розкладу -->
+    <string name="import_preparing">Підготовка…</string>
+    <string name="import_downloading">Завантажую розклад…</string>
+    <string name="import_checking">Перевіряю розклад…</string>
+    <string name="import_done">Готово</string>
+    <string name="import_info">Розклад (близько 3 МБ) завантажується лише вперше та під час оновлення. Він зберігається у внутрішній пам\'яті застосунку й займає близько 7 МБ.</string>
+    <string name="import_failed">Не вдалося завантажити розклад: %1$s.</string>
+    <string name="update_failed">Оновлення не вдалося: %1$s.\nВідправлення й надалі відповідають поточному розкладу.</string>
+    <string name="progress">%1$s %2$d %%</string>
+
+    <!-- причини помилок -->
+    <string name="error_no_internet">немає підключення до інтернету</string>
+    <string name="error_timeout">сервер не відповідає</string>
+    <string name="error_corrupted">завантажений файл пошкоджено</string>
+    <string name="error_download">помилка завантаження</string>
+    <string name="error_no_space">у телефоні замало місця</string>
+    <string name="error_unknown">невідома помилка</string>
+    <string name="error_server_code">сервер повернув код %1$d</string>
+    <string name="error_empty_response">порожня відповідь</string>
+    <string name="error_cannot_save">не вдається зберегти розклад</string>
+    <string name="error_unknown_format">невідомий формат розкладу – оновіть застосунок</string>
+    <string name="error_incomplete">неповний розклад</string>
+
+    <!-- Šalinkarta та Brno iD -->
+    <string name="ticket_combination">QR-код дає змогу поєднувати проїзні документи під час поїздок за межі Брно – за брненські зони 100 + 101 ви не платите, докуповуєте лише квиток на зони, не покриті проїзним. Під час перевірки квитків ви зобов\'язані на вимогу пред\'явити будь-який офіційний документ, засвідчений печаткою видавця, з фотографією, ім\'ям, прізвищем і датою народження.</string>
+    <string name="ticket_qr_not_found">На зображенні не вдалося знайти QR-код. Спробуйте знімок екрана, на якому QR-код видно повністю й чітко.</string>
+    <string name="ticket_loaded">QR-код завантажено</string>
+    <string name="ticket_label_hint">Підпис над QR-кодом (напр. e-mail облікового запису Brno iD). Можна залишити порожнім.</string>
+    <string name="ticket_save">ЗБЕРЕГТИ</string>
+    <string name="ticket_logout_question">Вийти?</string>
+    <string name="ticket_logout_text">QR-код Šalinkarta буде видалено із застосунку, а застосунок вийде з Brno iD.</string>
+    <string name="ticket_logout">ВИЙТИ</string>
+    <string name="ticket_brno_id">Brno iD</string>
+    <string name="ticket_intro">Додайте до застосунку QR-код своєї Šalinkarta. Тоді він буде доступний будь-коли – навіть без інтернету.</string>
+    <string name="ticket_login_info">Увійдіть через свій обліковий запис Brno iD – застосунок завантажить QR-код дійсної Šalinkarta й збереже його. Пароль ви вводите безпосередньо на сторінці Brno iD, застосунок його не зберігає.</string>
+    <string name="ticket_login_button">УВІЙТИ ЧЕРЕЗ BRNO ID</string>
+    <string name="ticket_from_screenshot">Завантажити зі знімка екрана</string>
+    <string name="ticket_valid_note">Для іменних квитків для перевірки дійсності проїзного документа використовується QR-код нижче.</string>
+    <string name="ticket_cannot_show">Не вдається показати QR-код – завантажте його, будь ласка, ще раз.</string>
+    <string name="ticket_saved_on">збережено %1$s</string>
+    <string name="ticket_refresh">Оновити</string>
+    <string name="brnoid_loading">Завантажую Brno iD…</string>
+    <string name="brnoid_downloading_qr">Завантажую QR-код…</string>
+    <string name="brnoid_qr_failed">Не вдалося завантажити QR-код. Спробуйте ще раз або завантажте його зі знімка екрана.</string>
+    <string name="brnoid_no_ticket">В обліковому записі Brno iD не знайдено жодного квитка.</string>
+    <string name="brnoid_no_valid_ticket">В обліковому записі Brno iD немає дійсного квитка. Поточний QR-код залишився збереженим.</string>
+    <string name="brnoid_searching">Шукаю дійсний квиток…</string>
+    <string name="brnoid_login">Увійдіть через свій обліковий запис Brno iD</string>
+    <string name="brnoid_which_ticket">Яка Šalinkarta?</string>
+</resources>

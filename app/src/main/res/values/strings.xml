@@ -1,0 +1,171 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    App texts – English = DEFAULT language: used when the phone language is not supported
+    (Czech is in values-cs, Slovak values-sk, Ukrainian values-uk).
+    %1$s = text, %1$d = number; \n = new line.
+-->
+<resources>
+    <!-- not translated (same in all languages) -->
+    <string name="app_name" translatable="false">Odjezdy</string>
+    <string name="drawer_slogan" translatable="false">Lighter, Safer, Smarter.</string>
+    <string name="import_title" translatable="false">Odjezdy Brno</string>
+
+    <!-- general -->
+    <string name="cancel">CANCEL</string>
+    <string name="cancel_short">Cancel</string>
+    <string name="try_again">Try again</string>
+    <string name="minutes">%1$d min</string>
+    <string name="minutes_approx">± %1$d min</string>
+    <string name="minutes_text">%1$s min</string>
+    <string name="percent">%1$d %%</string>
+    <string name="direction">» %1$s</string>
+    <string name="zone">Zone %1$s</string>
+
+    <!-- screens -->
+    <string name="screen_departures">Departures</string>
+    <string name="menu_departures">Current departures</string>
+    <string name="screen_map">Map</string>
+    <string name="menu_map">Vehicle positions</string>
+    <string name="screen_incidents">Disruptions</string>
+    <string name="menu_incidents">Service disruptions</string>
+    <string name="screen_ticket">QR code</string>
+    <string name="menu_ticket">Šalinkarta – QR code</string>
+    <string name="screen_settings">Settings</string>
+    <string name="menu_settings">Settings</string>
+    <string name="trip_timetable">Timetable</string>
+
+    <!-- drawer header -->
+    <string name="drawer_subtitle">burn it to the ground.</string>
+
+    <!-- icon descriptions -->
+    <string name="cd_favorite">Favourite</string>
+    <string name="cd_add_account">Add account</string>
+    <string name="cd_filter">Filter</string>
+    <string name="cd_clear">Clear</string>
+    <string name="cd_remove_favorite">Remove from favourites</string>
+    <string name="cd_low_floor">Low-floor</string>
+    <string name="cd_my_location">My location</string>
+    <string name="cd_ticket_qr">Šalinkarta QR code</string>
+
+    <!-- stop list -->
+    <string name="search_hint">Stop name...</string>
+
+    <!-- stop detail -->
+    <string name="live_connecting">Connecting to live data…</string>
+    <string name="live_unavailable">Live data unavailable – times according to the timetable.</string>
+    <string name="no_departures">Nothing departs from here in the next 2 hours.</string>
+
+    <!-- trip timetable -->
+    <string name="vehicle_gone">The vehicle is no longer in the live data.</string>
+    <string name="trip_not_available">The timetable of this trip is not available (extra service).</string>
+    <string name="trip_delay_note">Times are recalculated using the current delay. The delay may change during the trip!</string>
+
+    <!-- disruptions -->
+    <string name="incidents_error">Disruptions could not be loaded: %1$s.</string>
+    <string name="incidents_none">There are no reported disruptions at the moment.</string>
+    <string name="incidents_ended_today">Ended today</string>
+    <string name="incidents_source">Source: www.dpmb.cz · tap to open details (in Czech)</string>
+    <string name="incident_default_title">Service disruption</string>
+
+    <!-- map -->
+    <string name="map_type_auto">Automatic</string>
+    <string name="map_type_light">Light</string>
+    <string name="map_type_silver">Silver</string>
+    <string name="map_type_night">Night</string>
+    <string name="map_type_dark">Dark</string>
+    <string name="on_time">on time</string>
+    <string name="map_no_live_data">Vehicle positions are unavailable – check your internet connection.</string>
+    <string name="location_off">Location is turned off on your phone</string>
+    <string name="location_no_permission">The app has no access to your location</string>
+    <string name="location_searching">Finding your location…</string>
+    <string name="location_not_found">Your location could not be found</string>
+    <string name="location_outside">You are outside the IDS JMK area</string>
+    <string name="action_turn_on">Turn on</string>
+    <string name="action_allow">Allow</string>
+    <string name="action_settings">Settings</string>
+    <string name="filter_title">Vehicles to show</string>
+    <string name="filter_trams">Trams</string>
+    <string name="filter_trolleybuses">Trolleybuses</string>
+    <string name="filter_buses_city">Buses – Brno</string>
+    <string name="filter_buses_regional">Buses – regional</string>
+    <string name="filter_trains">Trains</string>
+    <string name="filter_selected_lines">Selected lines</string>
+    <string name="filter_lines_hint">e.g. 4, 52, N89</string>
+    <string name="filter_low_floor">Low-floor only</string>
+    <string name="filter_apply">FILTER</string>
+
+    <!-- mode of transport in the platform description -->
+    <string name="kind_tram">Tram</string>
+    <string name="kind_trolleybus">Trolley</string>
+    <string name="kind_train">Train</string>
+    <string name="kind_bus">Bus</string>
+
+    <!-- settings -->
+    <string name="settings_general">General</string>
+    <string name="settings_language">Language</string>
+    <string name="language_auto">Automatic (phone language)</string>
+    <string name="settings_start_screen">Start screen</string>
+    <string name="settings_map">Map</string>
+    <string name="settings_map_type">Map type</string>
+    <string name="settings_timetable">Timetable</string>
+    <string name="settings_valid_until">Valid until: %1$s</string>
+    <string name="settings_downloaded">Downloaded %1$s</string>
+    <string name="settings_outdated">The server has not published a new timetable since %1$s – departures follow the last downloaded one.</string>
+    <string name="settings_update_now">Update now</string>
+    <string name="settings_updating">Updating…</string>
+    <string name="settings_update_auto">New versions are checked automatically when the app opens</string>
+    <string name="settings_wifi_only">Update over Wi-Fi only</string>
+    <string name="settings_wifi_only_desc">About 3 MB. When the timetable is about to expire, it is downloaded over mobile data too.</string>
+    <string name="settings_debug">Debug mode</string>
+    <string name="settings_credits">Timetables and vehicle positions: © KORDIS JMK, a.s., data.brno.cz (CC BY 4.0)\nMap: © OpenFreeMap, © OpenMapTiles, data © OpenStreetMap contributors</string>
+
+    <!-- timetable download -->
+    <string name="import_preparing">Preparing…</string>
+    <string name="import_downloading">Downloading the timetable…</string>
+    <string name="import_checking">Checking the timetable…</string>
+    <string name="import_done">Done</string>
+    <string name="import_info">The timetable (about 3 MB) is downloaded only the first time and when updating. It is stored in the app\'s internal storage and takes about 7 MB.</string>
+    <string name="import_failed">The timetable could not be downloaded: %1$s.</string>
+    <string name="update_failed">Update failed: %1$s.\nDepartures still follow the current timetable.</string>
+    <string name="progress">%1$s %2$d %%</string>
+
+    <!-- error reasons -->
+    <string name="error_no_internet">no internet connection</string>
+    <string name="error_timeout">the server is not responding</string>
+    <string name="error_corrupted">the downloaded file is corrupted</string>
+    <string name="error_download">download error</string>
+    <string name="error_no_space">not enough storage space on the phone</string>
+    <string name="error_unknown">unknown error</string>
+    <string name="error_server_code">the server returned code %1$d</string>
+    <string name="error_empty_response">empty response</string>
+    <string name="error_cannot_save">the timetable cannot be saved</string>
+    <string name="error_unknown_format">unknown timetable format – please update the app</string>
+    <string name="error_incomplete">incomplete timetable</string>
+
+    <!-- Šalinkarta and Brno iD -->
+    <string name="ticket_combination">The QR code lets you combine tickets when travelling outside Brno – you do not pay the fare for the Brno zones 100 + 101 and only buy a ticket for the zones not covered by your pass. During a ticket inspection you must, on request, show any official ID stamped by its issuer that includes a photo, first name, surname and date of birth.</string>
+    <string name="ticket_qr_not_found">No QR code was found in the image. Try a screenshot in which the whole QR code is sharp.</string>
+    <string name="ticket_loaded">QR code loaded</string>
+    <string name="ticket_label_hint">Label above the QR code (e.g. the e-mail of your Brno iD account). You can leave it empty.</string>
+    <string name="ticket_save">SAVE</string>
+    <string name="ticket_logout_question">Sign out?</string>
+    <string name="ticket_logout_text">The Šalinkarta QR code will be deleted from the app and the app will sign out of Brno iD.</string>
+    <string name="ticket_logout">SIGN OUT</string>
+    <string name="ticket_brno_id">Brno iD</string>
+    <string name="ticket_intro">Add the QR code of your Šalinkarta to the app. It will then be available any time – even without internet.</string>
+    <string name="ticket_login_info">Sign in with your Brno iD account – the app downloads the QR code of your valid Šalinkarta and saves it. You enter your password directly on the Brno iD page; the app does not store it.</string>
+    <string name="ticket_login_button">SIGN IN WITH BRNO ID</string>
+    <string name="ticket_from_screenshot">Load from a screenshot</string>
+    <string name="ticket_valid_note">For non-transferable tickets, the QR code below is used to check the validity of the ticket.</string>
+    <string name="ticket_cannot_show">The QR code cannot be displayed – please load it again.</string>
+    <string name="ticket_saved_on">saved %1$s</string>
+    <string name="ticket_refresh">Refresh</string>
+    <string name="brnoid_loading">Loading Brno iD…</string>
+    <string name="brnoid_downloading_qr">Downloading the QR code…</string>
+    <string name="brnoid_qr_failed">The QR code could not be downloaded. Try again or load it from a screenshot.</string>
+    <string name="brnoid_no_ticket">No ticket was found on the Brno iD account.</string>
+    <string name="brnoid_no_valid_ticket">There is no valid ticket on the Brno iD account. The current QR code remains saved.</string>
+    <string name="brnoid_searching">Looking for a valid ticket…</string>
+    <string name="brnoid_login">Sign in with your Brno iD account</string>
+    <string name="brnoid_which_ticket">Which Šalinkarta?</string>
+</resources>

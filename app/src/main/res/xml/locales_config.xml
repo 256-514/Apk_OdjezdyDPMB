@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Jazyky appky pro systémové Nastavení telefonu (Android 13+): Aplikace → Odjezdy → Jazyk -->
+<locale-config xmlns:android="http://schemas.android.com/apk/res/android">
+    <locale android:name="cs" />
+    <locale android:name="sk" />
+    <locale android:name="en" />
+    <locale android:name="uk" />
+</locale-config>

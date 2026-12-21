@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.Odjezdy" parent="android:Theme.Material.Light.NoActionBar">
+        <!-- pozadí okna a načítací obrazovky v barvě loga -->
+        <item name="android:windowBackground">#2B458C</item>
+        <item name="android:windowSplashScreenBackground">#2B458C</item>
+    </style>
+</resources>

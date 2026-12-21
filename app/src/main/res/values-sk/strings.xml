@@ -1,0 +1,162 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Texty appky – slovenčina. Chýbajúce texty (názov appky, slogan) sa berú z values/strings.xml. -->
+<resources>
+    <!-- obecné -->
+    <string name="cancel">ZRUŠIŤ</string>
+    <string name="cancel_short">Zrušiť</string>
+    <string name="try_again">Skúsiť znova</string>
+    <string name="minutes">%1$d min</string>
+    <string name="minutes_approx">± %1$d min</string>
+    <string name="minutes_text">%1$s min</string>
+    <string name="percent">%1$d %%</string>
+    <string name="direction">» %1$s</string>
+    <string name="zone">Zóna %1$s</string>
+
+    <!-- obrazovky -->
+    <string name="screen_departures">Odchody</string>
+    <string name="menu_departures">Aktuálne odchody</string>
+    <string name="screen_map">Mapa</string>
+    <string name="menu_map">Poloha vozidiel</string>
+    <string name="screen_incidents">Mimoriadnosti</string>
+    <string name="menu_incidents">Mimoriadne udalosti</string>
+    <string name="screen_ticket">QR kód</string>
+    <string name="menu_ticket">Šalinkarta – QR kód</string>
+    <string name="screen_settings">Nastavenia</string>
+    <string name="menu_settings">Nastavenia</string>
+    <string name="trip_timetable">Cestovný poriadok</string>
+
+    <!-- hlavička menu -->
+    <string name="drawer_subtitle">vypáliť do základov.</string>
+
+    <!-- popisy ikon -->
+    <string name="cd_favorite">Obľúbená</string>
+    <string name="cd_add_account">Pridať účet</string>
+    <string name="cd_filter">Filter</string>
+    <string name="cd_clear">Vymazať</string>
+    <string name="cd_remove_favorite">Odobrať z obľúbených</string>
+    <string name="cd_low_floor">Nízkopodlažné</string>
+    <string name="cd_my_location">Moja poloha</string>
+    <string name="cd_ticket_qr">QR kód šalinkarty</string>
+
+    <!-- zoznam zastávok -->
+    <string name="search_hint">Názov zastávky...</string>
+
+    <!-- detail zastávky -->
+    <string name="live_connecting">Pripájam sa k živým dátam…</string>
+    <string name="live_unavailable">Živé dáta nie sú dostupné – časy podľa cestovného poriadku.</string>
+    <string name="no_departures">V najbližších 2 hodinách odtiaľto nič nejde.</string>
+
+    <!-- cestovný poriadok spoja -->
+    <string name="vehicle_gone">Vozidlo už nie je v živých dátach.</string>
+    <string name="trip_not_available">Cestovný poriadok tohto spoja nie je k dispozícii (mimoriadny spoj).</string>
+    <string name="trip_delay_note">Časové údaje sú prepočítané podľa aktuálneho meškania. Meškanie sa môže počas jazdy zmeniť!</string>
+
+    <!-- mimoriadne udalosti -->
+    <string name="incidents_error">Mimoriadne udalosti sa nepodarilo načítať: %1$s.</string>
+    <string name="incidents_none">Momentálne nie sú hlásené žiadne mimoriadne udalosti.</string>
+    <string name="incidents_ended_today">Dnes ukončené</string>
+    <string name="incidents_source">Zdroj: www.dpmb.cz · ťuknutím otvoríš podrobnosti</string>
+    <string name="incident_default_title">Mimoriadna udalosť</string>
+
+    <!-- mapa -->
+    <string name="map_type_auto">Automatická</string>
+    <string name="map_type_light">Svetlá</string>
+    <string name="map_type_silver">Strieborná</string>
+    <string name="map_type_night">Nočná</string>
+    <string name="map_type_dark">Tmavá</string>
+    <string name="on_time">načas</string>
+    <string name="map_no_live_data">Polohy vozidiel nie sú dostupné – skontroluj pripojenie na internet.</string>
+    <string name="location_off">Poloha je v telefóne vypnutá</string>
+    <string name="location_no_permission">Appka nemá prístup k polohe</string>
+    <string name="location_searching">Hľadám polohu…</string>
+    <string name="location_not_found">Polohu sa nepodarilo zistiť</string>
+    <string name="location_outside">Si mimo oblasti IDS JMK</string>
+    <string name="action_turn_on">Zapnúť</string>
+    <string name="action_allow">Povoliť</string>
+    <string name="action_settings">Nastavenia</string>
+    <string name="filter_title">Vozidlá na zobrazenie</string>
+    <string name="filter_trams">Električky</string>
+    <string name="filter_trolleybuses">Trolejbusy</string>
+    <string name="filter_buses_city">Autobusy – Brno</string>
+    <string name="filter_buses_regional">Autobusy – regionálne</string>
+    <string name="filter_trains">Vlaky</string>
+    <string name="filter_selected_lines">Vybrané linky</string>
+    <string name="filter_lines_hint">napr. 4, 52, N89</string>
+    <string name="filter_low_floor">Iba nízkopodlažné</string>
+    <string name="filter_apply">FILTROVAŤ</string>
+
+    <!-- druh dopravy v popise nástupišťa -->
+    <string name="kind_tram">Elek</string>
+    <string name="kind_trolleybus">Trol</string>
+    <string name="kind_train">Vlak</string>
+    <string name="kind_bus">Bus</string>
+
+    <!-- nastavenia -->
+    <string name="settings_general">Všeobecné</string>
+    <string name="settings_language">Jazyk</string>
+    <string name="language_auto">Automaticky (podľa telefónu)</string>
+    <string name="settings_start_screen">Obrazovka po spustení</string>
+    <string name="settings_map">Mapa</string>
+    <string name="settings_map_type">Typ mapy</string>
+    <string name="settings_timetable">Cestovný poriadok</string>
+    <string name="settings_valid_until">Platí do: %1$s</string>
+    <string name="settings_downloaded">Stiahnuté %1$s</string>
+    <string name="settings_outdated">Server od %1$s nevydal nový cestovný poriadok – odchody sa riadia posledným stiahnutým.</string>
+    <string name="settings_update_now">Aktualizovať teraz</string>
+    <string name="settings_updating">Aktualizujem…</string>
+    <string name="settings_update_auto">Nová verzia sa kontroluje sama pri otvorení appky</string>
+    <string name="settings_wifi_only">Aktualizovať iba cez Wi-Fi</string>
+    <string name="settings_wifi_only_desc">Asi 3 MB. Keď cestovný poriadok končí, stiahne sa aj cez mobilné dáta.</string>
+    <string name="settings_debug">Ladiaci režim</string>
+    <string name="settings_credits">Cestovné poriadky a polohy vozidiel: © KORDIS JMK, a.s., data.brno.cz (CC BY 4.0)\nMapa: © OpenFreeMap, © OpenMapTiles, dáta © prispievatelia OpenStreetMap</string>
+
+    <!-- stiahnutie cestovného poriadku -->
+    <string name="import_preparing">Pripravujem…</string>
+    <string name="import_downloading">Sťahujem cestovný poriadok…</string>
+    <string name="import_checking">Kontrolujem cestovný poriadok…</string>
+    <string name="import_done">Hotovo</string>
+    <string name="import_info">Cestovný poriadok (asi 3 MB) sa sťahuje iba prvýkrát a pri aktualizácii. Uloží sa do vnútornej pamäte appky a zaberie asi 7 MB.</string>
+    <string name="import_failed">Cestovný poriadok sa nepodarilo stiahnuť: %1$s.</string>
+    <string name="update_failed">Aktualizácia sa nepodarila: %1$s.\nOdchody sa naďalej riadia doterajším cestovným poriadkom.</string>
+    <string name="progress">%1$s %2$d %%</string>
+
+    <!-- dôvody chýb -->
+    <string name="error_no_internet">chýba pripojenie na internet</string>
+    <string name="error_timeout">server neodpovedá</string>
+    <string name="error_corrupted">stiahnutý súbor je poškodený</string>
+    <string name="error_download">chyba pri sťahovaní</string>
+    <string name="error_no_space">v telefóne je málo miesta</string>
+    <string name="error_unknown">neznáma chyba</string>
+    <string name="error_server_code">server vrátil kód %1$d</string>
+    <string name="error_empty_response">prázdna odpoveď</string>
+    <string name="error_cannot_save">nedá sa uložiť cestovný poriadok</string>
+    <string name="error_unknown_format">neznámy formát cestovného poriadku – aktualizuj appku</string>
+    <string name="error_incomplete">neúplný cestovný poriadok</string>
+
+    <!-- šalinkarta a Brno iD -->
+    <string name="ticket_combination">QR kód vám umožní kombinovať cestovné doklady pri ceste mimo Brna – t. j. za brnianske zóny 100 + 101 cestovné neplatíte, dokupujete iba lístok pre nepredplatené zóny. Pri prepravnej kontrole ste na požiadanie povinní predložiť akýkoľvek oficiálny preukaz overený pečiatkou vydavateľa, ktorý obsahuje fotografiu, meno, priezvisko a dátum narodenia.</string>
+    <string name="ticket_qr_not_found">Na obrázku sa nepodarilo nájsť QR kód. Skús snímku obrazovky, na ktorej je QR celý a ostrý.</string>
+    <string name="ticket_loaded">QR kód načítaný</string>
+    <string name="ticket_label_hint">Popis nad QR kódom (napr. e-mail účtu Brno iD). Môžeš nechať prázdne.</string>
+    <string name="ticket_save">ULOŽIŤ</string>
+    <string name="ticket_logout_question">Odhlásiť?</string>
+    <string name="ticket_logout_text">QR kód šalinkarty sa z appky vymaže a appka sa odhlási z Brno iD.</string>
+    <string name="ticket_logout">ODHLÁSIŤ</string>
+    <string name="ticket_brno_id">Brno iD</string>
+    <string name="ticket_intro">Pridaj si do appky QR kód svojej šalinkarty. Potom sa zobrazí kedykoľvek – aj bez internetu.</string>
+    <string name="ticket_login_info">Prihlás sa svojím účtom Brno iD – appka si stiahne QR kód platnej šalinkarty a uloží si ho. Heslo zadávaš priamo na stránke Brno iD, appka ho neukladá.</string>
+    <string name="ticket_login_button">PRIHLÁSIŤ CEZ BRNO ID</string>
+    <string name="ticket_from_screenshot">Načítať zo snímky obrazovky</string>
+    <string name="ticket_valid_note">Pre neprenosné lístky platí nižšie uvedený QR kód na kontrolu platnosti cestovného dokladu.</string>
+    <string name="ticket_cannot_show">QR kód sa nedá zobraziť – načítaj ho, prosím, znova.</string>
+    <string name="ticket_saved_on">uložené %1$s</string>
+    <string name="ticket_refresh">Obnoviť</string>
+    <string name="brnoid_loading">Načítavam Brno iD…</string>
+    <string name="brnoid_downloading_qr">Sťahujem QR kód…</string>
+    <string name="brnoid_qr_failed">QR kód sa nepodarilo stiahnuť. Skús to znova alebo ho načítaj zo snímky obrazovky.</string>
+    <string name="brnoid_no_ticket">Na účte Brno iD sa nenašiel žiadny lístok.</string>
+    <string name="brnoid_no_valid_ticket">Na účte Brno iD nie je žiadny platný lístok. Doterajší QR kód zostal uložený.</string>
+    <string name="brnoid_searching">Hľadám platný lístok…</string>
+    <string name="brnoid_login">Prihlás sa svojím účtom Brno iD</string>
+    <string name="brnoid_which_ticket">Ktorá šalinkarta?</string>
+</resources>

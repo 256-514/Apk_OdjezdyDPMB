@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Záloha do cloudu (Android 11 a starší): QR kód šalinkarty se nezálohuje -->
+<full-backup-content>
+    <exclude domain="sharedpref" path="salinkarta.xml" />
+</full-backup-content>
