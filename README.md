@@ -20,8 +20,7 @@ Odjezdy zaberou v telefonu jen **26,68 MB** – zhruba **polovinu** toho, co pů
 | Polohy vozidel | ✅ živě | ✅ živě, plynulý pohyb |
 | Jízdní řád spoje | ✅ | ✅ dle aktuálního zpoždění |
 | Mapové podklady | Google Maps | OpenFreeMap (bez služeb Google) |
-| Jazyky | | CZ, SK, EN, UA |
-| Reklamy a analytika | | žádné |
+| Jazyky | CZ, EN | CZ, SK, EN, UA |
 | Podpora | ❌ končí v lednu 2027 | ✅ aktivní vývoj |
 
 DPMBinfo navíc nabízí vyhledání spojení, seznam vozidel, změny v dopravě, novinky, informace o tarifu, jízdenky, schémata linek, parkoviště P+R a výluky a události na mapě. Odjezdy se soustředí jen na to, co se používá denně: odjezdy, polohu vozidel, mimořádnosti a šalinkartu.
