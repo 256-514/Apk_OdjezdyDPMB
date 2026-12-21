@@ -20,7 +20,6 @@ Odjezdy zaberou v telefonu jen **26,68 MB** – zhruba **polovinu** toho, co pů
 | Polohy vozidel | ✅ živě | ✅ živě, plynulý pohyb |
 | Jízdní řád spoje | ✅ | ✅ dle aktuálního zpoždění |
 | Mapové podklady | Google Maps | OpenFreeMap (bez služeb Google) |
-| Typy map | Standardní, Noční, Tmavá, Stříbrná, Retro, Automatická | Světlá, Stříbrná, Noční, Tmavá, Automatická |
 | Jazyky | | CZ, SK, EN, UA |
 | Reklamy a analytika | | žádné |
 | Podpora | ❌ končí v lednu 2027 | ✅ aktivní vývoj |
