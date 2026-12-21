@@ -1,3 +1,11 @@
+import java.util.Properties
+
+// hesla k podpisovému klíči z keystore.properties (není na GitHubu)
+val podpis = Properties().apply {
+    val soubor = rootProject.file("keystore.properties")
+    if (soubor.exists()) soubor.inputStream().use { load(it) }
+}
+
 plugins {
     alias(libs.plugins.android.application)
     alias(libs.plugins.kotlin.compose)
@@ -14,12 +22,21 @@ android {
         minSdk = 26
         targetSdk = 37
         versionCode = 1
-        versionName = "1.0"
+        versionName = "1.0.0"
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
 
         // jen 64bit ARM (Honor 200 i všechny novější telefony) – appka je o desítky MB menší
         ndk { abiFilters += "arm64-v8a" }
+    }
+
+    signingConfigs {
+        create("release") {
+            storeFile = podpis.getProperty("storeFile")?.let { file(it) }
+            storePassword = podpis.getProperty("storePassword")
+            keyAlias = podpis.getProperty("keyAlias")
+            keyPassword = podpis.getProperty("keyPassword")
+        }
     }
 
     buildTypes {
@@ -32,8 +49,7 @@ android {
                 getDefaultProguardFile("proguard-android-optimize.txt"),
                 "proguard-rules.pro"
             )
-            // jen pro testování – podepíše release stejným klíčem jako debug
-            signingConfig = signingConfigs.getByName("debug")
+            signingConfig = signingConfigs.getByName("release")
         }
     }
     compileOptions {
