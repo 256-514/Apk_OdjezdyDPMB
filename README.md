@@ -10,7 +10,7 @@ Neoficiální Android aplikace s aktuálními odjezdy, polohou vozidel a QR kód
 
 | | DPMBinfo | **Odjezdy** |
 | --- | --- | --- |
-| Celková velikost | 53,47 MB (2027 verze: 80+ MB!) | **26,68 MB** |
+| Celková velikost | 53,47 MB (2027 verze: **80+ MB!**) | **26,68 MB** |
 | Aplikace | 44,79 MB | **18,09 MB** |
 | Data | 9,14 MB | 11,96 MB (vč. mezipaměti 3,36 MB) |
 | Offline jízdní řád | ❌ | ✅ |
