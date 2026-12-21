@@ -2,7 +2,7 @@
 
 Neoficiální Android aplikace s aktuálními odjezdy, polohou vozidel a QR kódem šalinkarty pro MHD Brno a celý Integrovaný dopravní systém Jihomoravského kraje. Vznikla jako náhrada za aplikaci DPMBinfo – je malá, rychlá, šetrná k baterii a jízdní řád funguje i bez internetu.
 
-**[⬇ Stáhnout instalační soubor (APK)](https://github.com/256-514/Apk_OdjezdyDPMB/releases/latest/download/Odjezdy.apk)** · [všechny verze](https://github.com/256-514/Apk_OdjezdyDPMB/releases)
+**[⬇ Stáhnout instalační soubor (APK)](https://github.com/256-514/Apk_OdjezdyDPMB/releases/latest)** · [všechny verze](https://github.com/256-514/Apk_OdjezdyDPMB/releases)
 
 > Aplikace není produktem Dopravního podniku města Brna ani společnosti KORDIS JMK. Používá jejich veřejně dostupná data.
 
@@ -34,7 +34,7 @@ DPMBinfo navíc nabízí vyhledání spojení, seznam vozidel, změny v dopravě
 
 ## Instalace
 
-1. Stáhni [Odjezdy.apk](https://github.com/256-514/Apk_OdjezdyDPMB/releases/latest/download/Odjezdy.apk) v telefonu.
+1. Stáhni [Odjezdy.apk](https://github.com/256-514/Apk_OdjezdyDPMB/releases/latest) v telefonu.
 2. Otevři stažený soubor a povol instalaci z tohoto zdroje.
 3. Při prvním spuštění se stáhne jízdní řád (asi 3 MB).
 
