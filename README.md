@@ -10,20 +10,20 @@ Neoficiální Android aplikace s aktuálními odjezdy, polohou vozidel a QR kód
 
 Odjezdy zaberou v telefonu jen **26,68 MB** – zhruba **polovinu** toho, co původní aplikace DPMBinfo (53,47 MB). A to včetně celého jízdního řádu, který mají uložený přímo v telefonu.
 
-| | **Odjezdy** | DPMBinfo |
+| | DPMBinfo | **Odjezdy** |
 | --- | --- | --- |
-| **Celkem v telefonu** | **26,68 MB** | 53,47 MB |
-| Aplikace | **18,09 MB** | 44,79 MB |
-| Data | 11,96 MB (z toho mezipaměť 3,36 MB) | 9,14 MB |
-| Jízdní řád uložený v telefonu | ✅ odjezdy fungují i bez internetu | ❌ odjezdy jen s internetem |
-| QR kód šalinkarty bez internetu | ✅ uložený šifrovaně v aplikaci | ❌ potřebuje připojení |
-| Polohy vozidel na mapě | ✅ živě, s plynulým pohybem | ✅ živě |
-| Trasa a jízdní řád vybraného spoje | ✅ přepočtené podle zpoždění | ✅ |
-| Mapové podklady | OpenFreeMap – nepotřebuje služby Google | Google Maps |
-| Typy mapy | Světlá, Stříbrná, Noční, Tmavá, Automatická | Standardní, Noční, Tmavá, Stříbrná, Retro, Automatická |
-| Jazyky | čeština, slovenština, angličtina, ukrajinština | |
-| Reklamy a analytika | žádné | |
-| Podpora | ✅ dál se vyvíjí | ❌ končí koncem ledna 2027 |
+| Celková velikost | 53,47 MB | **26,68 MB** |
+| Aplikace | 44,79 MB | **18,09 MB** |
+| Data | 9,14 MB | 11,96 MB (vč. mezipaměti 3,36 MB) |
+| Offline jízdní řád | ❌ | ✅ |
+| Šalinkarta offline | ❌ | ✅ šifrovaně uložená |
+| Polohy vozidel | ✅ živě | ✅ živě, plynulý pohyb |
+| Jízdní řád spoje | ✅ | ✅ dle aktuálního zpoždění |
+| Mapové podklady | Google Maps | OpenFreeMap (bez služeb Google) |
+| Typy map | Standardní, Noční, Tmavá, Stříbrná, Retro, Automatická | Světlá, Stříbrná, Noční, Tmavá, Automatická |
+| Jazyky | | CZ, SK, EN, UA |
+| Reklamy a analytika | | žádné |
+| Podpora | ❌ končí v lednu 2027 | ✅ aktivní vývoj |
 
 DPMBinfo navíc nabízí vyhledání spojení, seznam vozidel, změny v dopravě, novinky, informace o tarifu, jízdenky, schémata linek, parkoviště P+R a výluky a události na mapě. Odjezdy se soustředí jen na to, co se používá denně: odjezdy, polohu vozidel, mimořádnosti a šalinkartu.
 
