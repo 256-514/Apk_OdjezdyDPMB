@@ -35,7 +35,7 @@ Jízdní řád je uložený v telefonu, takže odjezdy fungují i bez internetu.
 
 - Heslo k Brno iD se zadává jen na oficiální stránce Brno iD v aplikaci a aplikace ho neukládá.
 - QR kód šalinkarty je uložený šifrovaně (Android Keystore) a vyřazený ze záloh telefonu.
-- Poloha se zjišťuje jen po klepnutí na tlačítko polohy na mapě a nikam se neodesílá.
+- „Moje poloha" se zjišťuje jen po klepnutí na tlačítko polohy na mapě a nikam se neodesílá.
 - Aplikace neobsahuje reklamy ani analytiku.
 
 ## Data a licence dat
