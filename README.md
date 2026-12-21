@@ -6,9 +6,7 @@ Neoficiální Android aplikace s aktuálními odjezdy, polohou vozidel a QR kód
 
 > Aplikace není produktem Dopravního podniku města Brna ani společnosti KORDIS JMK. Používá jejich veřejně dostupná data.
 
-## Poloviční velikost oproti DPMBinfo
-
-Odjezdy zaberou v telefonu jen **26,68 MB** – zhruba **polovinu** toho, co původní aplikace DPMBinfo (53,47 MB). A to včetně celého jízdního řádu, který mají uložený přímo v telefonu.
+## Rozdíly oproti původní aplikaci DPMBinfo
 
 | | DPMBinfo | **Odjezdy** |
 | --- | --- | --- |
