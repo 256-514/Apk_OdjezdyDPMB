@@ -26,7 +26,6 @@ android {
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
 
-        // jen 64bit ARM (Honor 200 i všechny novější telefony) – appka je o desítky MB menší
         ndk { abiFilters += "arm64-v8a" }
     }
 
