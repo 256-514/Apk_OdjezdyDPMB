@@ -21,7 +21,6 @@ Neoficiální Android aplikace s aktuálními odjezdy, polohou vozidel a QR kód
 | Polohy vozidel | ✅ živě | ✅ živě, plynulý pohyb |
 | Jízdní řád spoje | ✅ dle aktuálního zpoždění | ✅ dle aktuálního zpoždění |
 | Sledování Googlem | ✅ | ❌ |
-| Šalinkarta offline | ❌ | ✅ šifrovaně uložená |
 | Jazyky | CZ, EN | CZ, SK, EN, UA |
 | Podpora | ❌ končí v lednu 2027 | ✅ aktivní vývoj |
 
