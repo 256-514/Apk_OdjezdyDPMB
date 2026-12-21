@@ -27,17 +27,9 @@ Aktualizace se instaluje stejně – přes stávající aplikaci, data zůstanou
 
 **Velikost v telefonu:** aplikace asi 23 MB, data asi 9 MB, mezipaměť mapy nejvýš asi 10 MB.
 
-## Jak to funguje
+## Jízdní řád a data
 
-| Část | Odkud | Jak často |
-| --- | --- | --- |
-| Jízdní řád | malá databáze (~3 MB), kterou z GTFS IDS JMK vyrábí [DPMB-Routes](https://github.com/256-514/DPMB-Routes) přes GitHub Actions | aplikace se ptá nejvýš 1× za 3 hodiny, stahuje jen novou verzi |
-| Trasy linek | předpočítané úseky mezi zastávkami z [DPMB-Routes](https://github.com/256-514/DPMB-Routes) | kontrola 1× za hodinu |
-| Polohy a zpoždění vozidel | živá data KORDIS JMK (WebSocket) | jen když je aplikace otevřená |
-| Mimořádné události | web dpmb.cz | při otevření obrazovky |
-| Mapa | [OpenFreeMap](https://openfreemap.org) (MapLibre) | dlaždice se ukládají do mezipaměti |
-
-Když server nový jízdní řád nevydá, aplikace dál používá poslední stažený (platí zhruba měsíc dopředu). Po 3 dnech bez aktualizace na to upozorní v Nastavení.
+Jízdní řád je uložený v telefonu, takže odjezdy fungují i bez internetu. Aplikace si sama stahuje jeho nové verze (asi 3 MB, ve výchozím nastavení jen přes Wi-Fi). Polohy a zpoždění vozidel se načítají jen tehdy, když je aplikace otevřená.
 
 ## Soukromí
 
@@ -45,30 +37,6 @@ Když server nový jízdní řád nevydá, aplikace dál používá poslední st
 - QR kód šalinkarty je uložený šifrovaně (Android Keystore) a vyřazený ze záloh telefonu.
 - Poloha se zjišťuje jen po klepnutí na tlačítko polohy na mapě a nikam se neodesílá.
 - Aplikace neobsahuje reklamy ani analytiku.
-
-## Sestavení ze zdrojového kódu
-
-Kotlin + Jetpack Compose, Android Studio, minSdk 26.
-
-1. Naklonuj repozitář a otevři ho v Android Studiu.
-2. Pro release verzi vytvoř v kořenové složce soubor `keystore.properties` (je v `.gitignore`, na GitHub nepatří):
-
-   ```
-   storeFile=D:/cesta/ke/klici.jks
-   storePassword=…
-   keyAlias=…
-   keyPassword=…
-   ```
-
-3. **Build → Generate App Bundles or APKs → Generate APKs** (varianta *release*). Výsledek: `app/build/outputs/apk/release/app-release.apk`.
-
-Před vydáním zvyš v `app/build.gradle.kts` hodnoty `versionCode` a `versionName`. APK nahraj do vydání (Release) pod názvem **`Odjezdy.apk`** – na ten vede odkaz ke stažení.
-
-> **Změna formátu databáze jízdního řádu:** nejdřív vydat novou verzi aplikace, až potom změnit server (`jizdni_rad.py` v DPMB-Routes). Jinak aplikace nový jízdní řád odmítne.
-
-## Použité knihovny
-
-[MapLibre Android](https://github.com/maplibre/maplibre-native) · [OkHttp](https://square.github.io/okhttp/) · [Jsoup](https://jsoup.org) · [ZXing](https://github.com/zxing/zxing) · Jetpack Compose
 
 ## Data a licence dat
 
