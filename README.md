@@ -17,7 +17,7 @@ Neoficiální Android aplikace s aktuálními odjezdy, polohou vozidel a QR kód
 
 ## Instalace
 
-1. Stáhni [Odjezdy.apk](https://github.com/256-514/Apk_OdjezdyDPMB/releases/latest/download/v1.0.0/Apk_Odjezdy-v1.0.0.apk) v telefonu.
+1. Stáhni [Odjezdy.apk](https://github.com/256-514/Apk_OdjezdyDPMB/releases/download/v1.0.0/Apk_Odjezdy-v1.0.0.apk) v telefonu.
 2. Otevři stažený soubor a povol instalaci z tohoto zdroje.
 3. Při prvním spuštění se stáhne jízdní řád (asi 3 MB).
 
