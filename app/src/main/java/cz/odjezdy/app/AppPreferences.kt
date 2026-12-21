@@ -7,11 +7,8 @@ object Uloziste {
     private fun prefs(ctx: Context) =
         ctx.getSharedPreferences("odjezdy", Context.MODE_PRIVATE)
 
-    private val vychoziOblibene = listOf(
-        "Čápkova", "Kolejní", "Konečného náměstí", "Žebětín, hřbitov",
-        "Vozovna Komín", "Záhřebská", "Anthropos", "Laštůvkova",
-        "Skácelova", "Svratecká", "Rosického náměstí"
-    )
+    // zadne oblibene zastavky
+    private val vychoziOblibene = emptyList<String>()
 
     fun oblibene(ctx: Context): List<String> =
         prefs(ctx).getString("oblibene", null)
