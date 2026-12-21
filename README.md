@@ -13,15 +13,15 @@ Neoficiální Android aplikace s aktuálními odjezdy, polohou vozidel a QR kód
 | Celková velikost | 53,47 MB (2027 verze: **80+ MB!**) | **26,68 MB** |
 | Aplikace | 44,79 MB | **18,09 MB** |
 | Data | 9,14 MB | 11,96 MB (vč. mezipaměti 3,36 MB) |
+| Snadno dostupné aktuální odjezdy | ❌ | ✅ |
+| Oblíbené zastávky | ❌ | ✅ |
+| Refresh odjezdů | ❌ | ✅ |
 | Offline jízdní řád | ❌ | ✅ |
 | Šalinkarta offline | ❌ | ✅ šifrovaně uložená |
 | Polohy vozidel | ✅ živě | ✅ živě, plynulý pohyb |
 | Jízdní řád spoje | ✅ dle aktuálního zpoždění | ✅ dle aktuálního zpoždění |
 | Šalinkarta offline | ❌ | ✅ šifrovaně uložená |
 | Sledování Googlem | ✅ | ❌ |
-| Snadno dostupné aktuální odjezdy | ❌ | ✅ |
-| Oblíbené zastávky | ❌ | ✅ |
-| Refresh odjezdů | ❌ | ✅ |
 | Jazyky | CZ, EN | CZ, SK, EN, UA |
 | Podpora | ❌ končí v lednu 2027 | ✅ aktivní vývoj |
 
