@@ -21,6 +21,7 @@ Neoficiální Android aplikace s aktuálními odjezdy, polohou vozidel a QR kód
 | Polohy vozidel | ✅ živě | ✅ živě, plynulý pohyb |
 | Jízdní řád spoje | ✅ dle aktuálního zpoždění | ✅ dle aktuálního zpoždění |
 | Sledování Googlem | ✅ | ❌ |
+| Sběr dat – analytika | ✅ | ❌ |
 | Jazyky | CZ, EN | CZ, SK, EN, UA |
 | Podpora | ❌ končí v lednu 2027 | ✅ aktivní vývoj |
 
@@ -48,16 +49,28 @@ Aktualizace se instaluje stejně – přes stávající aplikaci, data zůstanou
 
 **Velikost v telefonu:** celkem asi 27 MB (aplikace 18 MB, data 12 MB včetně mezipaměti mapy).
 
-## Jízdní řád a data
-
-Jízdní řád je uložený v telefonu, takže odjezdy fungují i bez internetu. Aplikace si sama stahuje jeho nové verze (asi 3 MB, ve výchozím nastavení jen přes Wi-Fi). Polohy a zpoždění vozidel se načítají jen tehdy, když je aplikace otevřená.
-
-## Soukromí
-
-- Heslo k Brno iD se zadává jen na oficiální stránce Brno iD v aplikaci a aplikace ho neukládá.
-- QR kód šalinkarty je uložený šifrovaně (Android Keystore) a vyřazený ze záloh telefonu.
-- Poloha se zjišťuje jen po klepnutí na tlačítko polohy na mapě a nikam se neodesílá.
-- Aplikace neobsahuje reklamy ani analytiku.
+## Co aplikace ukládá
+ 
+Vše zůstává jen v telefonu, v soukromém úložišti aplikace, ke kterému ostatní aplikace nemají přístup. Nic se neodesílá autorovi ani třetím stranám.
+ 
+- **Nastavení a oblíbené zastávky** – jazyk, typ mapy, filtr vozidel, pořadí nástupišť.
+- **Jízdní řád** – databáze odjezdů (asi 7 MB) a trasy linek pro mapu.
+- **QR kód šalinkarty** – jen obsah kódu a popisek účtu, **zašifrované** klíčem v Android Keystore (AES-256-GCM). Klíč nejde z telefonu vyjmout a QR kód je vyřazený ze záloh do cloudu i z přenosu na nový telefon.
+- **Přihlášení k Brno iD** – heslo se zadává jen na oficiální stránce Brno iD a aplikace ho **nikdy neuloží ani nevidí**. Prohlížeč v aplikaci si pamatuje jen přihlášení (cookies), aby šlo QR kód obnovit bez nového zadání hesla. Odhlášením se smaže.
+- **Mezipaměť mapy** – naposledy zobrazené dlaždice mapy s omezenou velikostí; nejstarší se mažou samy.
+- **Instalační soubor aktualizace** – jen do dokončení instalace, pak se sám smaže.
+ 
+Aplikace nemá přístup ke kontaktům, fotkám, souborům ani jiným osobním údajům. Poloha se zjišťuje jen po klepnutí na tlačítko polohy na mapě a nikam se neodesílá. Aplikace neobsahuje reklamy ani analytiku.
+ 
+## Co aplikace stahuje
+ 
+- **Jízdní řád** (asi 3 MB) – z GitHubu, jakmile vyjde nový; ve výchozím nastavení jen přes Wi-Fi.
+- **Trasy linek pro mapu** – z GitHubu, jen když se změní.
+- **Polohy a zpoždění vozidel** – živě od KORDIS JMK, **jen když je aplikace otevřená**.
+- **Mimořádné události** – z webu DPMB při otevření obrazovky Mimořádnosti.
+- **Mapové podklady** – z OpenFreeMap při prohlížení mapy.
+- **Šalinkarta** – stránka Brno iD, jen když QR kód přidáváš nebo obnovuješ.
+- **Kontrola nové verze** – jednou týdně malý dotaz na GitHub (pár set bajtů); instalační soubor jen po stisku Stáhnout.
 
 ## Data a licence dat
 
