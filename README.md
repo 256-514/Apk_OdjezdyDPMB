@@ -29,7 +29,7 @@ Neoficiální **Android** aplikace s aktuálními odjezdy, polohou vozidel a QR 
 DPMBinfo navíc nabízí vyhledání spojení, seznam vozidel, změny v dopravě, novinky, informace o tarifu, jízdenky, schémata linek, parkoviště P+R a výluky a události na mapě. 
 Aplikace Odjezdy se soustředí jen na to, co uživatel používá denně.
 
-## Instalace
+# Instalace
 
 1. Stáhni [Odjezdy.apk](https://github.com/256-514/Apk_OdjezdyDPMB/releases/latest) v telefonu.
 2. Otevři stažený soubor a povol instalaci z tohoto zdroje.
@@ -41,7 +41,7 @@ Aktualizace se instaluje stejně – přes stávající aplikaci, data zůstanou
 
 **Velikost v telefonu:** celkem asi 27 MB (aplikace 18 MB, data 12 MB včetně mezipaměti mapy).
 
-## Funkce
+# Funkce
 
 - **Aktuální odjezdy** z oblíbených zastávek podle nástupišť, se zpožděním a nízkopodlažností z živých dat. Bez internetu se ukážou časy podle jízdního řádu.
 - **Poloha vozidel** na mapě v reálném čase – plynulý pohyb, filtr podle druhu dopravy a linek, trasa vybraného spoje, jízdní řád spoje přepočtený podle zpoždění, zastávky a moje poloha.
@@ -50,7 +50,7 @@ Aktualizace se instaluje stejně – přes stávající aplikaci, data zůstanou
 - **Typy mapy**: Světlá, Stříbrná, Noční, Tmavá a Automatická (podle tmavého režimu telefonu).
 - **Jazyky**: čeština, slovenština, angličtina, ukrajinština; automaticky podle telefonu, jinak angličtina.
 
-## Co aplikace ukládá
+# Co aplikace ukládá
  
 Vše zůstává jen v telefonu, v soukromém úložišti aplikace, ke kterému ostatní aplikace nemají přístup. Nic se neodesílá autorovi ani třetím stranám.
  
@@ -63,7 +63,7 @@ Vše zůstává jen v telefonu, v soukromém úložišti aplikace, ke kterému o
  
 Aplikace nemá přístup ke kontaktům, fotkám, souborům ani jiným osobním údajům. Poloha se zjišťuje jen po klepnutí na tlačítko polohy na mapě a nikam se neodesílá. Aplikace neobsahuje reklamy ani analytiku.
  
-## Co aplikace stahuje
+# Co aplikace stahuje
  
 - **Jízdní řád** (asi 3 MB) – z GitHubu, jakmile vyjde nový; ve výchozím nastavení jen přes Wi-Fi.
 - **Trasy linek pro mapu** – z GitHubu, jen když se změní.
@@ -73,7 +73,7 @@ Aplikace nemá přístup ke kontaktům, fotkám, souborům ani jiným osobním �
 - **Šalinkarta** – stránka Brno iD, jen když QR kód přidáváš nebo obnovuješ.
 - **Kontrola nové verze** – jednou týdně malý dotaz na GitHub (pár set bajtů); instalační soubor jen po stisku Stáhnout.
 
-## Data a licence dat
+# Data a licence dat
 
 - Jízdní řády a polohy vozidel: © KORDIS JMK, a.s., [data.brno.cz](https://data.brno.cz/datasets/379d2e9a7907460c8ca7fda1f3e84328/about) (CC BY 4.0)
 - Mimořádné události: © Dopravní podnik města Brna, a.s., [dpmb.cz](https://www.dpmb.cz)
