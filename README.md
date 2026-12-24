@@ -1,5 +1,5 @@
 Už jsi o tom slyšel??!! Teta Marta má novou ... 
-# **APLIKACI DPMB!!** 🎉🥳👯‍♀️🪩
+# **APLIKACI DPMB!!** 🎉🥳👯‍♀️🚌🚊
 
 # Odjezdy – MHD Brno a IDS JMK
 
