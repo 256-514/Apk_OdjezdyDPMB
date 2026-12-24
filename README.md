@@ -1,7 +1,5 @@
 Už jsi o tom slyšel??!!🗣️📣 😳👂🖐 Teta Marta má novou ... 
 # **APLIKACI DPMB!!** 🎉🥳👯‍♀️🚌🚊
-
-# **APLIKACI DPMB!!** 🎉🥳👯‍♀️🚌🚊
  
 Neoficiální **Android** aplikace s aktuálními odjezdy, polohou vozidel a QR kódem šalinkarty pro MHD Brno a celý Integrovaný dopravní systém Jihomoravského kraje. Vznikla jako náhrada za aplikaci DPMBinfo – je malá, rychlá, šetrná k baterii a jízdní řád funguje i bez internetu.
  
