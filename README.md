@@ -29,15 +29,6 @@ Neoficiální **Android** aplikace s aktuálními odjezdy, polohou vozidel a QR 
 DPMBinfo navíc nabízí vyhledání spojení, seznam vozidel, změny v dopravě, novinky, informace o tarifu, jízdenky, schémata linek, parkoviště P+R a výluky a události na mapě. 
 Aplikace Odjezdy se soustředí jen na to, co uživatel používá denně.
 
-## Funkce
-
-- **Aktuální odjezdy** z oblíbených zastávek podle nástupišť, se zpožděním a nízkopodlažností z živých dat. Bez internetu se ukážou časy podle jízdního řádu.
-- **Poloha vozidel** na mapě v reálném čase – plynulý pohyb, filtr podle druhu dopravy a linek, trasa vybraného spoje, jízdní řád spoje přepočtený podle zpoždění, zastávky a moje poloha.
-- **Mimořádné události** z webu DPMB.
-- **Šalinkarta – QR kód**: přihlášení přes Brno iD, QR kód se uloží šifrovaně v aplikaci a zobrazí se i bez internetu.
-- **Typy mapy**: Světlá, Stříbrná, Noční, Tmavá a Automatická (podle tmavého režimu telefonu).
-- **Jazyky**: čeština, slovenština, angličtina, ukrajinština; automaticky podle telefonu, jinak angličtina.
-
 ## Instalace
 
 1. Stáhni [Odjezdy.apk](https://github.com/256-514/Apk_OdjezdyDPMB/releases/latest) v telefonu.
@@ -49,6 +40,15 @@ Aktualizace se instaluje stejně – přes stávající aplikaci, data zůstanou
 **Požadavky:** Android 8.0 nebo novější, 64bitový procesor ARM (prakticky všechny telefony od roku 2017).
 
 **Velikost v telefonu:** celkem asi 27 MB (aplikace 18 MB, data 12 MB včetně mezipaměti mapy).
+
+## Funkce
+
+- **Aktuální odjezdy** z oblíbených zastávek podle nástupišť, se zpožděním a nízkopodlažností z živých dat. Bez internetu se ukážou časy podle jízdního řádu.
+- **Poloha vozidel** na mapě v reálném čase – plynulý pohyb, filtr podle druhu dopravy a linek, trasa vybraného spoje, jízdní řád spoje přepočtený podle zpoždění, zastávky a moje poloha.
+- **Mimořádné události** z webu DPMB.
+- **Šalinkarta – QR kód**: přihlášení přes Brno iD, QR kód se uloží šifrovaně v aplikaci a zobrazí se i bez internetu.
+- **Typy mapy**: Světlá, Stříbrná, Noční, Tmavá a Automatická (podle tmavého režimu telefonu).
+- **Jazyky**: čeština, slovenština, angličtina, ukrajinština; automaticky podle telefonu, jinak angličtina.
 
 ## Co aplikace ukládá
  
