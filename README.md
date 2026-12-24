@@ -39,10 +39,14 @@ Aplikace Odjezdy se soustředí jen na to, co uživatel používá denně.
 2. Otevři stažený soubor a povol instalaci z tohoto zdroje.
 3. Při prvním spuštění se stáhne jízdní řád (asi 3 MB).
 
-Aktualizace se instaluje stejně – přes stávající aplikaci, data zůstanou.
-
+> [!NOTE]
+> Aplikace není z Google Play, proto Android nebo Google Play Protect může při instalaci zobrazit upozornění na neznámou aplikaci. Instalaci potvrď (např. volbou **Přesto nainstalovat** nebo **Další podrobnosti → Nainstalovat**).
+ 
+> [!TIP]
+> Nové verze nabídne aplikace sama (kontrola jednou týdně při spuštění) a nainstaluje je přes stávající – nastavení, oblíbené zastávky i šalinkarta zůstanou. Upozornění lze vypnout v Nastavení, kde jde novou verzi zkontrolovat i ručně klepnutím na **Verze**.
+ 
 **Požadavky:** Android 8.0 nebo novější, 64bitový procesor ARM (prakticky všechny telefony od roku 2017).
-
+ 
 **Velikost v telefonu:** celkem asi 27 MB (aplikace 18 MB, data 12 MB včetně mezipaměti mapy).
 
 # Funkce
