@@ -35,7 +35,7 @@ Aplikace Odjezdy se soustředí jen na to, co uživatel používá denně.
 
 # Instalace
 
-1. Stáhni [Odjezdy.apk](https://github.com/256-514/Apk_OdjezdyDPMB/releases/latest) v telefonu.
+1. V telefonu otevři [nejnovější verzi](https://github.com/256-514/Apk_OdjezdyDPMB/releases/latest) a v části **Assets** stáhni soubor `.apk`.
 2. Otevři stažený soubor a povol instalaci z tohoto zdroje.
 3. Při prvním spuštění se stáhne jízdní řád (asi 3 MB).
 
@@ -50,17 +50,19 @@ Aplikace Odjezdy se soustředí jen na to, co uživatel používá denně.
 **Velikost v telefonu:** celkem asi 27 MB (aplikace 18 MB, data 12 MB včetně mezipaměti mapy).
 
 # Funkce
-
-- **Aktuální odjezdy** z oblíbených zastávek podle nástupišť, se zpožděním a nízkopodlažností z živých dat. Bez internetu se ukážou časy podle jízdního řádu.
-- **Poloha vozidel** na mapě v reálném čase – plynulý pohyb, filtr podle druhu dopravy a linek, trasa vybraného spoje, jízdní řád spoje přepočtený podle zpoždění, zastávky a moje poloha.
+ 
+- **Aktuální odjezdy** z oblíbených zastávek s aktuálním zpožděním. Bez internetu se ukážou časy podle jízdního řádu.
+- **Polohy vozidel** na mapě v reálném čase.
 - **Mimořádné události** z webu DPMB.
-- **Šalinkarta – QR kód**: přihlášení přes Brno iD, QR kód se uloží šifrovaně v aplikaci a zobrazí se i bez internetu.
-- **Typy mapy**: Světlá, Stříbrná, Noční, Tmavá a Automatická (podle tmavého režimu telefonu).
+- **Šalinkarta – QR kód**: přihlášení přes Brno iD. QR kód se zobrazí se i bez internetu.
+- **Typy mapy**: Světlá, Stříbrná, Noční, Tmavá a Automatická (podle režimu telefonu).
 - **Jazyky**: čeština, slovenština, angličtina, ukrajinština; automaticky podle telefonu, jinak angličtina.
+- **Aktualizace z aplikace**: nová verze se stáhne a nainstaluje přímo z aplikace.
 
 # Co aplikace ukládá
  
-Vše zůstává jen v telefonu, v soukromém úložišti aplikace, ke kterému ostatní aplikace nemají přístup. Nic se neodesílá autorovi ani třetím stranám.
+> [!IMPORTANT]
+> Vše zůstává jen v telefonu, v soukromém úložišti aplikace, ke kterému ostatní aplikace nemají přístup. Nic se neodesílá autorovi ani třetím stranám.
  
 - **Nastavení a oblíbené zastávky** – jazyk, typ mapy, filtr vozidel, pořadí nástupišť.
 - **Jízdní řád** – databáze odjezdů (asi 7 MB) a trasy linek pro mapu.
@@ -69,7 +71,7 @@ Vše zůstává jen v telefonu, v soukromém úložišti aplikace, ke kterému o
 - **Mezipaměť mapy** – naposledy zobrazené dlaždice mapy s omezenou velikostí; nejstarší se mažou samy.
 - **Instalační soubor aktualizace** – jen do dokončení instalace, pak se sám smaže.
  
-Aplikace nemá přístup ke kontaktům, fotkám, souborům ani jiným osobním údajům. Poloha se zjišťuje jen po klepnutí na tlačítko polohy na mapě a nikam se neodesílá. Aplikace neobsahuje reklamy ani analytiku.
+Aplikace nemá přístup ke kontaktům, fotkám, souborům ani jiným osobním údajům. Aplikace neobsahuje reklamy ani analytiku.
  
 # Co aplikace stahuje
  
@@ -79,7 +81,7 @@ Aplikace nemá přístup ke kontaktům, fotkám, souborům ani jiným osobním �
 - **Mimořádné události** – z webu DPMB při otevření obrazovky Mimořádnosti.
 - **Mapové podklady** – z OpenFreeMap při prohlížení mapy.
 - **Šalinkarta** – stránka Brno iD, jen když QR kód přidáváš nebo obnovuješ.
-- **Kontrola nové verze** – jednou týdně malý dotaz na GitHub (pár set bajtů); instalační soubor jen po stisku Stáhnout.
+- **Kontrola nové verze** – jednou týdně malý dotaz na GitHub (pár set bajtů, nikam se neukládá); instalační soubor jen po stisku **Stáhnout**.
 
 # Data a licence dat
 
