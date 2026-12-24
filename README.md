@@ -7,9 +7,6 @@ Neoficiální **Android** aplikace s aktuálními odjezdy, polohou vozidel a QR 
  
 > [!IMPORTANT]
 > Aplikace není produktem Dopravního podniku města Brna ani společnosti KORDIS JMK. Používá jejich veřejně dostupná data.
- 
-> [!NOTE]
-> Aplikace je pouze pro Android. Verze pro iPhone není k dispozici.
 
 ## Srovnání s původní aplikaci DPMBinfo
 
